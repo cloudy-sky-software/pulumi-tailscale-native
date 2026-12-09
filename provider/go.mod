@@ -5,7 +5,7 @@ go 1.27
 require (
 	github.com/cloudy-sky-software/pulschema v0.0.0-20261202230743-06bb82dbdc50
 	github.com/cloudy-sky-software/pulumi-provider-framework v0.0.0-20261206180054-9477f057ff4c
-	github.com/getkin/kin-openapi v0.153.0
+	github.com/getkin/kin-openapi v0.154.0
 	github.com/pkg/errors v0.9.1
 	github.com/pulumi/pulumi-dotnet/pulumi-language-dotnet/v3 v3.121.0
 	github.com/pulumi/pulumi/pkg/v3 v3.279.0
