@@ -1,6 +1,6 @@
 {
   "name": "pulumi-tailscale-native",
   "devDependencies": {
-    "@typespec/compiler": "^1.17.0"
+    "@typespec/compiler": "^1.19.0"
   }
 }
