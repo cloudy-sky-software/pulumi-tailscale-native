@@ -133,7 +133,7 @@ def get_acl(query_params: Optional[Union['GetAclQueryParams', 'GetAclQueryParams
         ssh=pulumi.get(__ret__, 'ssh'),
         tag_owners=pulumi.get(__ret__, 'tag_owners'),
         tests=pulumi.get(__ret__, 'tests'))
-def get_acl_output(query_params: pulumi.Input[Optional[Optional[Union['GetAclQueryParams', 'GetAclQueryParamsDict']]]] = None,
+def get_acl_output(query_params: pulumi.Input[Optional[Union['GetAclQueryParams', 'GetAclQueryParamsDict']]] = None,
                    tailnet: pulumi.Input[Optional[_builtins.str]] = None,
                    opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetAclResult]:
     """
