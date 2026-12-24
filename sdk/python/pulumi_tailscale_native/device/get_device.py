@@ -252,7 +252,7 @@ def get_device(id: Optional[_builtins.str] = None,
         update_available=pulumi.get(__ret__, 'update_available'),
         user=pulumi.get(__ret__, 'user'))
 def get_device_output(id: pulumi.Input[Optional[_builtins.str]] = None,
-                      query_params: pulumi.Input[Optional[Optional[Union['GetDeviceQueryParams', 'GetDeviceQueryParamsDict']]]] = None,
+                      query_params: pulumi.Input[Optional[Union['GetDeviceQueryParams', 'GetDeviceQueryParamsDict']]] = None,
                       opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetDeviceResult]:
     """
     Use this data source to access information about an existing resource.

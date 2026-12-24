@@ -62,7 +62,7 @@ def list_devices(query_params: Optional[Union['ListDevicesQueryParams', 'ListDev
 
     return AwaitableListDevicesResult(
         devices=pulumi.get(__ret__, 'devices'))
-def list_devices_output(query_params: pulumi.Input[Optional[Optional[Union['ListDevicesQueryParams', 'ListDevicesQueryParamsDict']]]] = None,
+def list_devices_output(query_params: pulumi.Input[Optional[Union['ListDevicesQueryParams', 'ListDevicesQueryParamsDict']]] = None,
                         tailnet: pulumi.Input[Optional[_builtins.str]] = None,
                         opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListDevicesResult]:
     """

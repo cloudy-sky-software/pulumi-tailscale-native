@@ -71,7 +71,7 @@ def get_name_servers_config(query_params: Optional[Union['GetNameServersConfigQu
     return AwaitableGetNameServersConfigResult(
         dns=pulumi.get(__ret__, 'dns'),
         magic_dns=pulumi.get(__ret__, 'magic_dns'))
-def get_name_servers_config_output(query_params: pulumi.Input[Optional[Optional[Union['GetNameServersConfigQueryParams', 'GetNameServersConfigQueryParamsDict']]]] = None,
+def get_name_servers_config_output(query_params: pulumi.Input[Optional[Union['GetNameServersConfigQueryParams', 'GetNameServersConfigQueryParamsDict']]] = None,
                                    tailnet: pulumi.Input[Optional[_builtins.str]] = None,
                                    opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetNameServersConfigResult]:
     """

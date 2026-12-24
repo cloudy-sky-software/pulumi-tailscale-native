@@ -84,7 +84,7 @@ def get_key(id: Optional[_builtins.str] = None,
         expires=pulumi.get(__ret__, 'expires'),
         key=pulumi.get(__ret__, 'key'))
 def get_key_output(id: pulumi.Input[Optional[_builtins.str]] = None,
-                   query_params: pulumi.Input[Optional[Optional[Union['GetKeyQueryParams', 'GetKeyQueryParamsDict']]]] = None,
+                   query_params: pulumi.Input[Optional[Union['GetKeyQueryParams', 'GetKeyQueryParamsDict']]] = None,
                    tailnet: pulumi.Input[Optional[_builtins.str]] = None,
                    opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetKeyResult]:
     """
