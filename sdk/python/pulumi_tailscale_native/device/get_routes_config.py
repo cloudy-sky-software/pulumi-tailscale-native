@@ -71,7 +71,7 @@ def get_routes_config(id: Optional[_builtins.str] = None,
         advertised_routes=pulumi.get(__ret__, 'advertised_routes'),
         enabled_routes=pulumi.get(__ret__, 'enabled_routes'))
 def get_routes_config_output(id: pulumi.Input[Optional[_builtins.str]] = None,
-                             query_params: pulumi.Input[Optional[Optional[Union['GetRoutesConfigQueryParams', 'GetRoutesConfigQueryParamsDict']]]] = None,
+                             query_params: pulumi.Input[Optional[Union['GetRoutesConfigQueryParams', 'GetRoutesConfigQueryParamsDict']]] = None,
                              opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetRoutesConfigResult]:
     """
     Use this data source to access information about an existing resource.

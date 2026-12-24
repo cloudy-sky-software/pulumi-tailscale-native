@@ -62,7 +62,7 @@ def list_keys(query_params: Optional[Union['ListKeysQueryParams', 'ListKeysQuery
 
     return AwaitableListKeysResult(
         items=pulumi.get(__ret__, 'items'))
-def list_keys_output(query_params: pulumi.Input[Optional[Optional[Union['ListKeysQueryParams', 'ListKeysQueryParamsDict']]]] = None,
+def list_keys_output(query_params: pulumi.Input[Optional[Union['ListKeysQueryParams', 'ListKeysQueryParamsDict']]] = None,
                      tailnet: pulumi.Input[Optional[_builtins.str]] = None,
                      opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListKeysResult]:
     """

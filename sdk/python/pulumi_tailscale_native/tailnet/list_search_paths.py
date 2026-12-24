@@ -61,7 +61,7 @@ def list_search_paths(query_params: Optional[Union['ListSearchPathsQueryParams',
 
     return AwaitableListSearchPathsResult(
         search_paths=pulumi.get(__ret__, 'search_paths'))
-def list_search_paths_output(query_params: pulumi.Input[Optional[Optional[Union['ListSearchPathsQueryParams', 'ListSearchPathsQueryParamsDict']]]] = None,
+def list_search_paths_output(query_params: pulumi.Input[Optional[Union['ListSearchPathsQueryParams', 'ListSearchPathsQueryParamsDict']]] = None,
                              tailnet: pulumi.Input[Optional[_builtins.str]] = None,
                              opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ListSearchPathsResult]:
     """

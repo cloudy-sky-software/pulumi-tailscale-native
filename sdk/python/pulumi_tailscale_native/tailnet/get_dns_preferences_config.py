@@ -61,7 +61,7 @@ def get_dns_preferences_config(query_params: Optional[Union['GetDNSPreferencesCo
 
     return AwaitableGetDNSPreferencesConfigResult(
         magic_dns=pulumi.get(__ret__, 'magic_dns'))
-def get_dns_preferences_config_output(query_params: pulumi.Input[Optional[Optional[Union['GetDNSPreferencesConfigQueryParams', 'GetDNSPreferencesConfigQueryParamsDict']]]] = None,
+def get_dns_preferences_config_output(query_params: pulumi.Input[Optional[Union['GetDNSPreferencesConfigQueryParams', 'GetDNSPreferencesConfigQueryParamsDict']]] = None,
                                       tailnet: pulumi.Input[Optional[_builtins.str]] = None,
                                       opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetDNSPreferencesConfigResult]:
     """
