@@ -3,11 +3,11 @@ module github.com/cloudy-sky-software/pulumi-tailscale-native/provider
 go 1.27
 
 require (
-	github.com/cloudy-sky-software/pulschema v0.0.0-20261229023541-d2c06dc9c9d3
-	github.com/cloudy-sky-software/pulumi-provider-framework v0.0.0-20261229153646-b9551cc9c4c8
+	github.com/cloudy-sky-software/pulschema v0.0.0-20261229192358-4939ba8d68c6
+	github.com/cloudy-sky-software/pulumi-provider-framework v0.0.0-20261230002000-28644f5057e7
 	github.com/getkin/kin-openapi v0.154.0
 	github.com/pkg/errors v0.9.1
-	github.com/pulumi/pulumi-dotnet/pulumi-language-dotnet/v3 v3.122.2
+	github.com/pulumi/pulumi-dotnet/pulumi-language-dotnet/v3 v3.122.3
 	github.com/pulumi/pulumi/pkg/v3 v3.283.0
 	github.com/pulumi/pulumi/sdk/v3 v3.283.0
 	github.com/stretchr/testify v1.12.1
@@ -23,7 +23,6 @@ require (
 	github.com/apparentlymart/go-textseg/v15 v15.0.0 // indirect
 	github.com/aymanbagabas/go-osc52/v2 v2.0.1 // indirect
 	github.com/blang/semver v3.5.1+incompatible // indirect
-	github.com/cenkalti/backoff/v5 v5.0.3 // indirect
 	github.com/cenkalti/backoff/v7 v7.0.3 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/charmbracelet/bubbles v1.0.0 // indirect
@@ -128,9 +127,9 @@ require (
 	go.uber.org/multierr v1.11.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	go.yaml.in/yaml/v4 v4.0.0 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
+	golang.org/x/crypto v0.60.0 // indirect
 	golang.org/x/mod v0.43.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/term v0.48.0 // indirect
