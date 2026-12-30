@@ -3,13 +3,13 @@ module github.com/cloudy-sky-software/pulumi-tailscale-native/provider
 go 1.27
 
 require (
-	github.com/cloudy-sky-software/pulschema v0.0.0-20261229192358-4939ba8d68c6
-	github.com/cloudy-sky-software/pulumi-provider-framework v0.0.0-20261230002000-28644f5057e7
+	github.com/cloudy-sky-software/pulschema v0.0.0-20261230155437-fc844e0de84c
+	github.com/cloudy-sky-software/pulumi-provider-framework v0.0.0-20261230160231-1fcc478ec5b7
 	github.com/getkin/kin-openapi v0.154.0
 	github.com/pkg/errors v0.9.1
 	github.com/pulumi/pulumi-dotnet/pulumi-language-dotnet/v3 v3.122.3
-	github.com/pulumi/pulumi/pkg/v3 v3.283.0
-	github.com/pulumi/pulumi/sdk/v3 v3.283.0
+	github.com/pulumi/pulumi/pkg/v3 v3.284.0
+	github.com/pulumi/pulumi/sdk/v3 v3.284.0
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/oauth2 v0.38.0
 	gopkg.in/yaml.v3 v3.0.1
